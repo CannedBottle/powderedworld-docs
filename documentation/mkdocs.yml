@@ -34,6 +34,8 @@ nav:
       - Using PowderSimulation: Tutorials\using_powdersimulation.md
       - Making Custom ElementBehaviors: Tutorials\making_custom_elementbehaviors.md
       - FireBehavior Explanation: Tutorials\fire_behavior_explanation.md
+      - Generating Collisions: Tutorials\generating_collisions.md
+      - Character Interaction: Tutorials\character_interaction.md
       - Saving and Loading Worlds: Tutorials\saving_and_loading_worlds.md
   - Reference:
       - PowderSimulation: powdersimnode.md
@@ -41,5 +43,7 @@ nav:
       - WorldStreamer: worldstreamer.md
       - Elements: elements.md
       - Cell Functions: cell_class_functions.md
+      - CollisionComponent: collisioncomponent.md
+      - SimInteractionComponent: siminteractioncomponent.md
       - Save Order: saving+loading/save_order.md
   - About: about.md
